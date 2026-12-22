@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "prusaslicer": {
+      "type": "http",
+      "url": "http://127.0.0.1:16193/mcp",
+      "headers": {
+        "Authorization": "Bearer ${PRUSASLICER_MCP_KEY}"
+      }
+    }
+  }
+}

@@ -13,7 +13,7 @@ Run `npm install` once for the generator dependencies, then the commands in `src
 
 ## Environment setup
 
-`.mcp.json` reads its secrets from environment variables. They live in `.env` (gitignored). `.env.example` lists every variable. [direnv](https://direnv.net) loads `.env` through the committed `.envrc` whenever a shell enters this folder.
+`.mcp.json` reads its secrets from environment variables. They live in `.env` (gitignored). `.env.example` lists every variable. [direnv](https://direnv.net) loads `.env` through `.envrc` (gitignored) whenever a shell enters this folder.
 
 On a new machine:
 
@@ -30,9 +30,10 @@ On a new machine:
    cp .env.example .env
    ```
 
-3. Allow the `.envrc` (again after any `.envrc` change):
+3. Create `.envrc` and allow it (run `direnv allow` again after any `.envrc` change):
 
    ```bash
+   echo 'dotenv' > .envrc
    direnv allow
    ```
 

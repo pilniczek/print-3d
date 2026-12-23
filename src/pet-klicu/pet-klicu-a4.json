@@ -1,0 +1,52 @@
+{
+  "output": "pet-klicu-a4.svg",
+  "paper": "A4",
+  "parts": [
+    {
+      "id": "klic-d",
+      "color": "green",
+      "hole": "star",
+      "text": "8NVK",
+      "cuts": "zigzag",
+      "bow": "clover"
+    },
+    {
+      "id": "klic-c",
+      "color": "yellow",
+      "hole": "heart",
+      "text": "A83D",
+      "cuts": "stairs",
+      "bow": "diamond"
+    },
+    {
+      "id": "klic-e",
+      "color": "blue",
+      "hole": "square",
+      "text": "V2X3",
+      "cuts": "wave",
+      "bow": "shield"
+    },
+    {
+      "id": "klic-a",
+      "color": "red",
+      "hole": "circle",
+      "text": "U4J3",
+      "cuts": "scallop",
+      "bow": "round"
+    },
+    {
+      "id": "klic-b",
+      "color": "grey",
+      "hole": "triangle",
+      "text": "8FUT",
+      "cuts": "castle",
+      "bow": "hexagon"
+    }
+  ],
+  "titleBlock": {
+    "title": "PĚT KLÍČŮ",
+    "scale": "1:1",
+    "date": "2026-10",
+    "code": "BP-002"
+  }
+}

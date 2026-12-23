@@ -1,5 +1,16 @@
 # print-3d
 
+## Projects
+
+Each project has its own folder in `src/`. Generators used by one project only live in that project's `tools/` folder. Generators shared by several projects live in `src/tools/`.
+
+- [src/tiles/](src/tiles/) - tabletop tile STLs.
+- [src/pokladna/](src/pokladna/) - blueprint drawings of the on-board computer parts (A2, A4).
+- [src/pet-klicu/](src/pet-klicu/) - five-keys riddle: key drawing, key STLs, their generators and a warded lock opened only by the answer key ([key-lock-design.md](src/pet-klicu/key-lock-design.md), STLs in [stl/lock/](src/pet-klicu/stl/lock/)).
+- [src/tools/](src/tools/) - shared drawing generators and title blocks; drawing rules and all generator commands in [src/tools/blueprint.md](src/tools/blueprint.md).
+
+Run `npm install` once for the generator dependencies, then the commands in `src/tools/blueprint.md` from this folder.
+
 ## Environment setup
 
 `.mcp.json` reads its secrets from environment variables. They live in `.env` (gitignored). `.env.example` lists every variable. [direnv](https://direnv.net) loads `.env` through the committed `.envrc` whenever a shell enters this folder.

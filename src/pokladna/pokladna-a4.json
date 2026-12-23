@@ -1,0 +1,22 @@
+{
+  "output": "pokladna-a4.svg",
+  "paper": "A4",
+  "parts": [
+    {
+      "id": "pokladna",
+      "kind": "cylinder",
+      "label": "VÝPOČETNÍ JÁDRO TYPU J.U.J."
+    },
+    {
+      "id": "koder",
+      "kind": "plate",
+      "label": "BINÁRNÍ KÓDOVAČ"
+    }
+  ],
+  "titleBlock": {
+    "title": "PALUBNÍ POČÍTAČ",
+    "scale": "1:1",
+    "date": "2026-10",
+    "code": "BP-001"
+  }
+}

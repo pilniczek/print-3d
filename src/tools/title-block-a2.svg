@@ -1,0 +1,17 @@
+  <g id="title-block" fill="none" stroke="#fff" stroke-width="5" transform="translate({{x}} {{y}})">
+    <rect x="0" y="0" width="1400" height="500"/>
+    <path d="M0 200 H1400 M0 350 H1400 M700 200 V500" stroke-width="3.5"/>
+    <g fill="#fff" stroke="none" font-family="'Courier New', Courier, monospace">
+      <text x="50" y="147" font-size="100" font-weight="bold" letter-spacing="10">{{title}}</text>
+      <g font-size="56" font-weight="bold" letter-spacing="5">
+        <text x="50" y="291">MĚŘÍTKO:</text>
+        <text x="655" y="291" text-anchor="end">{{scale}}</text>
+        <text x="50" y="441">FORMÁT:</text>
+        <text x="655" y="441" text-anchor="end">{{format}}</text>
+        <text x="750" y="291">DATUM:</text>
+        <text x="1355" y="291" text-anchor="end">{{date}}</text>
+        <text x="750" y="441">KÓD:</text>
+        <text x="1355" y="441" text-anchor="end">{{code}}</text>
+      </g>
+    </g>
+  </g>

@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 2100 2970">
+  <defs>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse" x="200" y="35">
+      <path d="M50 0 L0 0 L0 50" fill="none" stroke="#6f8fbf" stroke-width="2"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="30" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0 L10 3 L0 6 Z" fill="#fff"/>
+    </marker>
+    <marker id="arrow-small" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="20" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0 L10 3 L0 6 Z" fill="#fff"/>
+    </marker>
+  </defs>
+
+  <g id="paper">
+    <rect width="2100" height="2970" fill="#1b3f73"/>
+  </g>
+
+  <g id="sheet" fill="none" stroke="#fff">
+    <rect x="200" y="35" width="1850" height="2900" fill="url(#grid)" stroke="none"/>
+    <rect x="50" y="35" width="2000" height="2900" stroke-width="10"/>
+  </g>
+
+  <g id="ruler" fill="none" stroke="#fff">
+    <path d="M200 35 V2935" stroke-width="5"/>
+    <path d="M200 2875 H180 M200 2865 H180 M200 2855 H180 M200 2845 H180 M200 2825 H180 M200 2815 H180 M200 2805 H180 M200 2795 H180 M200 2775 H180 M200 2765 H180 M200 2755 H180 M200 2745 H180 M200 2725 H180 M200 2715 H180 M200 2705 H180 M200 2695 H180 M200 2675 H180 M200 2665 H180 M200 2655 H180 M200 2645 H180 M200 2625 H180 M200 2615 H180 M200 2605 H180 M200 2595 H180 M200 2575 H180 M200 2565 H180 M200 2555 H180 M200 2545 H180 M200 2525 H180 M200 2515 H180 M200 2505 H180 M200 2495 H180 M200 2475 H180 M200 2465 H180 M200 2455 H180 M200 2445 H180 M200 2425 H180 M200 2415 H180 M200 2405 H180 M200 2395 H180 M200 2375 H180 M200 2365 H180 M200 2355 H180 M200 2345 H180 M200 2325 H180 M200 2315 H180 M200 2305 H180 M200 2295 H180 M200 2275 H180 M200 2265 H180 M200 2255 H180 M200 2245 H180 M200 2225 H180 M200 2215 H180 M200 2205 H180 M200 2195 H180 M200 2175 H180 M200 2165 H180 M200 2155 H180 M200 2145 H180 M200 2125 H180 M200 2115 H180 M200 2105 H180 M200 2095 H180 M200 2075 H180 M200 2065 H180 M200 2055 H180 M200 2045 H180 M200 2025 H180 M200 2015 H180 M200 2005 H180 M200 1995 H180 M200 1975 H180 M200 1965 H180 M200 1955 H180 M200 1945 H180 M200 1925 H180 M200 1915 H180 M200 1905 H180 M200 1895 H180 M200 1875 H180 M200 1865 H180 M200 1855 H180 M200 1845 H180 M200 1825 H180 M200 1815 H180 M200 1805 H180 M200 1795 H180 M200 1775 H180 M200 1765 H180 M200 1755 H180 M200 1745 H180 M200 1725 H180 M200 1715 H180 M200 1705 H180 M200 1695 H180 M200 1675 H180 M200 1665 H180 M200 1655 H180 M200 1645 H180 M200 1625 H180 M200 1615 H180 M200 1605 H180 M200 1595 H180 M200 1575 H180 M200 1565 H180 M200 1555 H180 M200 1545 H180 M200 1525 H180 M200 1515 H180 M200 1505 H180 M200 1495 H180 M200 1475 H180 M200 1465 H180 M200 1455 H180 M200 1445 H180 M200 1425 H180 M200 1415 H180 M200 1405 H180 M200 1395 H180 M200 1375 H180 M200 1365 H180 M200 1355 H180 M200 1345 H180 M200 1325 H180 M200 1315 H180 M200 1305 H180 M200 1295 H180 M200 1275 H180 M200 1265 H180 M200 1255 H180 M200 1245 H180 M200 1225 H180 M200 1215 H180 M200 1205 H180 M200 1195 H180 M200 1175 H180 M200 1165 H180 M200 1155 H180 M200 1145 H180 M200 1125 H180 M200 1115 H180 M200 1105 H180 M200 1095 H180 M200 1075 H180 M200 1065 H180 M200 1055 H180 M200 1045 H180 M200 1025 H180 M200 1015 H180 M200 1005 H180 M200 995 H180 M200 975 H180 M200 965 H180 M200 955 H180 M200 945 H180 M200 925 H180 M200 915 H180 M200 905 H180 M200 895 H180" stroke-width="2"/>
+    <path d="M200 2835 H165 M200 2735 H165 M200 2635 H165 M200 2535 H165 M200 2435 H165 M200 2335 H165 M200 2235 H165 M200 2135 H165 M200 2035 H165 M200 1935 H165 M200 1835 H165 M200 1735 H165 M200 1635 H165 M200 1535 H165 M200 1435 H165 M200 1335 H165 M200 1235 H165 M200 1135 H165 M200 1035 H165 M200 935 H165" stroke-width="3.5"/>
+    <path d="M200 2885 H140 M200 2785 H140 M200 2685 H140 M200 2585 H140 M200 2485 H140 M200 2385 H140 M200 2285 H140 M200 2185 H140 M200 2085 H140 M200 1985 H140 M200 1885 H140 M200 1785 H140 M200 1685 H140 M200 1585 H140 M200 1485 H140 M200 1385 H140 M200 1285 H140 M200 1185 H140 M200 1085 H140 M200 985 H140 M200 885 H140" stroke-width="5"/>
+    <g fill="#fff" stroke="none" font-family="'Courier New', Courier, monospace" font-size="40" text-anchor="end">
+      <text x="125" y="2899">0</text>
+      <text x="125" y="2799">1</text>
+      <text x="125" y="2699">2</text>
+      <text x="125" y="2599">3</text>
+      <text x="125" y="2499">4</text>
+      <text x="125" y="2399">5</text>
+      <text x="125" y="2299">6</text>
+      <text x="125" y="2199">7</text>
+      <text x="125" y="2099">8</text>
+      <text x="125" y="1999">9</text>
+      <text x="125" y="1899">10</text>
+      <text x="125" y="1799">11</text>
+      <text x="125" y="1699">12</text>
+      <text x="125" y="1599">13</text>
+      <text x="125" y="1499">14</text>
+      <text x="125" y="1399">15</text>
+      <text x="125" y="1299">16</text>
+      <text x="125" y="1199">17</text>
+      <text x="125" y="1099">18</text>
+      <text x="125" y="999">19</text>
+      <text x="125" y="899">20</text>
+      <text x="125" y="825" font-size="35" text-anchor="middle">[CM]</text>
+    </g>
+  </g>
+
+  <g id="klic-d-top-view" transform="translate(620 261) rotate(90) scale(2)" fill="none" stroke="#fff" stroke-linejoin="round">
+    <mask id="klic-d-outside" maskUnits="userSpaceOnUse" x="-48" y="-25" width="370" height="170">
+      <rect x="-48" y="-25" width="370" height="170" fill="#fff"/>
+      <g fill="#000" stroke="none"><path d="M104,46 H294 L312,58 L298,70 L288,70 L288,70 L263,92 L238,70 L213,92 L188,70 L163,92 L138,70 L138,70 L104,74 Z"/><rect x="98" y="40" width="22" height="40" rx="4"/><g transform="translate(111 60) scale(1.5204000000000002 1.5) translate(-111 -60)"><circle cx="62" cy="35" r="25"/><circle cx="62" cy="85" r="25"/><circle cx="38" cy="60" r="25"/><circle cx="86" cy="60" r="25"/><circle cx="62" cy="60" r="26"/></g></g>
+    </mask>
+    <g mask="url(#klic-d-outside)" stroke-width="2.5"><path d="M104,46 H294 L312,58 L298,70 L288,70 L288,70 L263,92 L238,70 L213,92 L188,70 L163,92 L138,70 L138,70 L104,74 Z"/><rect x="98" y="40" width="22" height="40" rx="4"/><g transform="translate(111 60) scale(1.5204000000000002 1.5) translate(-111 -60)" stroke-width="1.655"><circle cx="62" cy="35" r="25"/><circle cx="62" cy="85" r="25"/><circle cx="38" cy="60" r="25"/><circle cx="86" cy="60" r="25"/><circle cx="62" cy="60" r="26"/></g></g>
+    <g stroke-width="1.25" transform="rotate(-90 6.5 60)"><polygon points="6.5,44 10.6,54.3 21.7,55.1 13.2,62.2 15.9,72.9 6.5,67 -2.9,72.9 -0.2,62.2 -8.7,55.1 2.4,54.3"/></g>
+    <path d="M150,54 H286" stroke-width="1"/>
+    <text transform="translate(51.5 60) rotate(-90)" y="10.2" fill="#fff" stroke="none" text-anchor="middle" font-family="Tahoma, Verdana, sans-serif" font-size="28">8NVK</text>
+  </g>
+
+  <g id="klic-d-labels" fill="#fff" font-family="'Courier New', Courier, monospace">
+    <text x="650" y="559.4" font-size="28"><tspan x="650" dy="0">• zelená barva</tspan><tspan x="650" dy="45">• čtyřlístková hlava</tspan><tspan x="650" dy="45">• hvězdicový otvor</tspan><tspan x="650" dy="45">• pilovité zuby</tspan><tspan x="650" dy="45">• nápis 8NVK</tspan></text>
+  </g>
+
+  <g id="klic-c-top-view" transform="translate(1470 261) rotate(90) scale(2)" fill="none" stroke="#fff" stroke-linejoin="round">
+    <mask id="klic-c-outside" maskUnits="userSpaceOnUse" x="-48" y="-25" width="370" height="170">
+      <rect x="-48" y="-25" width="370" height="170" fill="#fff"/>
+      <g fill="#000" stroke="none"><path d="M104,46 H294 L312,58 L298,70 L288,70 L288,74.4 L258,74.4 L258,78.8 L228,78.8 L228,83.2 L198,83.2 L198,87.6 L168,87.6 L168,92 L138,92 L138,70 L104,74 Z"/><rect x="98" y="40" width="22" height="40" rx="4"/><g transform="translate(114 60) scale(1.4615 1.4423) translate(-114 -60)"><polygon points="62,8 114,60 62,112 10,60"/></g></g>
+    </mask>
+    <g mask="url(#klic-c-outside)" stroke-width="2.5"><path d="M104,46 H294 L312,58 L298,70 L288,70 L288,74.4 L258,74.4 L258,78.8 L228,78.8 L228,83.2 L198,83.2 L198,87.6 L168,87.6 L168,92 L138,92 L138,70 L104,74 Z"/><rect x="98" y="40" width="22" height="40" rx="4"/><g transform="translate(114 60) scale(1.4615 1.4423) translate(-114 -60)" stroke-width="1.722"><polygon points="62,8 114,60 62,112 10,60"/></g></g>
+    <g stroke-width="1.25" transform="rotate(-90 8 60)"><path d="M8,74 C-14,60 -6,44 8,54 C22,44 30,60 8,74 Z"/></g>
+    <path d="M150,54 H286" stroke-width="1"/>
+    <text transform="translate(53 60) rotate(-90)" y="10.2" fill="#fff" stroke="none" text-anchor="middle" font-family="Tahoma, Verdana, sans-serif" font-size="28">A83D</text>
+  </g>
+
+  <g id="klic-c-labels" fill="#fff" font-family="'Courier New', Courier, monospace">
+    <text x="1500" y="559.4" font-size="28"><tspan x="1500" dy="0">• žlutá barva</tspan><tspan x="1500" dy="45">• kosočtvercová hlava</tspan><tspan x="1500" dy="45">• srdcový otvor</tspan><tspan x="1500" dy="45">• schodovité zuby</tspan><tspan x="1500" dy="45">• nápis A83D</tspan></text>
+  </g>
+
+  <g id="klic-e-top-view" transform="translate(626 1061) rotate(90) scale(2)" fill="none" stroke="#fff" stroke-linejoin="round">
+    <mask id="klic-e-outside" maskUnits="userSpaceOnUse" x="-48" y="-22" width="370" height="170">
+      <rect x="-48" y="-22" width="370" height="170" fill="#fff"/>
+      <g fill="#000" stroke="none"><path d="M104,46 H294 L312,58 L298,70 L288,70 L288,70 L285.5,71 L283,73.6 L280.5,77.6 L278,82.1 L275.5,86.5 L273,89.9 L270.5,91.8 L268,91.8 L265.5,89.9 L263,86.5 L260.5,82.1 L258,77.6 L255.5,73.6 L253,71 L250.5,70 L248,71 L245.5,73.6 L243,77.6 L240.5,82.1 L238,86.5 L235.5,89.9 L233,91.8 L230.5,91.8 L228,89.9 L225.5,86.5 L223,82.1 L220.5,77.6 L218,73.6 L215.5,71 L213,70 L210.5,71 L208,73.6 L205.5,77.6 L203,82.1 L200.5,86.5 L198,89.9 L195.5,91.8 L193,91.8 L190.5,89.9 L188,86.5 L185.5,82.1 L183,77.6 L180.5,73.6 L178,71 L175.5,70 L173,71 L170.5,73.6 L168,77.6 L165.5,82.1 L163,86.5 L160.5,89.9 L158,91.8 L155.5,91.8 L153,89.9 L150.5,86.5 L148,82.1 L145.5,77.6 L143,73.6 L140.5,71 L138,70 L138,70 L104,74 Z"/><rect x="98" y="40" width="22" height="40" rx="4"/><g transform="translate(112 60) scale(1.5 1.5) translate(-112 -60)"><path d="M12,22 V102 Q12,112 22,112 H58 Q96,112 112,62 Q96,12 58,12 H22 Q12,12 12,22 Z"/></g></g>
+    </mask>
+    <g mask="url(#klic-e-outside)" stroke-width="2.5"><path d="M104,46 H294 L312,58 L298,70 L288,70 L288,70 L285.5,71 L283,73.6 L280.5,77.6 L278,82.1 L275.5,86.5 L273,89.9 L270.5,91.8 L268,91.8 L265.5,89.9 L263,86.5 L260.5,82.1 L258,77.6 L255.5,73.6 L253,71 L250.5,70 L248,71 L245.5,73.6 L243,77.6 L240.5,82.1 L238,86.5 L235.5,89.9 L233,91.8 L230.5,91.8 L228,89.9 L225.5,86.5 L223,82.1 L220.5,77.6 L218,73.6 L215.5,71 L213,70 L210.5,71 L208,73.6 L205.5,77.6 L203,82.1 L200.5,86.5 L198,89.9 L195.5,91.8 L193,91.8 L190.5,89.9 L188,86.5 L185.5,82.1 L183,77.6 L180.5,73.6 L178,71 L175.5,70 L173,71 L170.5,73.6 L168,77.6 L165.5,82.1 L163,86.5 L160.5,89.9 L158,91.8 L155.5,91.8 L153,89.9 L150.5,86.5 L148,82.1 L145.5,77.6 L143,73.6 L140.5,71 L138,70 L138,70 L104,74 Z"/><rect x="98" y="40" width="22" height="40" rx="4"/><g transform="translate(112 60) scale(1.5 1.5) translate(-112 -60)" stroke-width="1.6669999999999998"><path d="M12,22 V102 Q12,112 22,112 H58 Q96,112 112,62 Q96,12 58,12 H22 Q12,12 12,22 Z"/></g></g>
+    <g stroke-width="1.25" transform="rotate(-90 7 63)"><rect x="-5" y="51" width="24" height="24"/></g>
+    <path d="M150,54 H286" stroke-width="1"/>
+    <text transform="translate(52 63) rotate(-90)" y="10.2" fill="#fff" stroke="none" text-anchor="middle" font-family="Tahoma, Verdana, sans-serif" font-size="28">V2X3</text>
+  </g>
+
+  <g id="klic-e-labels" fill="#fff" font-family="'Courier New', Courier, monospace">
+    <text x="650" y="1355.4" font-size="28"><tspan x="650" dy="0">• modrá barva</tspan><tspan x="650" dy="45">• štítová hlava</tspan><tspan x="650" dy="45">• čtvercový otvor</tspan><tspan x="650" dy="45">• vlnité zuby</tspan><tspan x="650" dy="45">• nápis V2X3</tspan></text>
+  </g>
+
+  <g id="klic-a-top-view" transform="translate(1470 1061) rotate(90) scale(2)" fill="none" stroke="#fff" stroke-linejoin="round">
+    <mask id="klic-a-outside" maskUnits="userSpaceOnUse" x="-48" y="-25" width="370" height="170">
+      <rect x="-48" y="-25" width="370" height="170" fill="#fff"/>
+      <g fill="#000" stroke="none"><path d="M104,46 H294 L312,58 L298,70 L288,70 A15,22 0 0,1 258,70 A15,22 0 0,1 228,70 A15,22 0 0,1 198,70 A15,22 0 0,1 168,70 A15,22 0 0,1 138,70 L138,70 L104,74 Z"/><rect x="98" y="40" width="22" height="40" rx="4"/><g transform="translate(112 60) scale(1.4706 1.4706) translate(-112 -60)"><circle cx="61" cy="60" r="51"/></g></g>
+    </mask>
+    <g mask="url(#klic-a-outside)" stroke-width="2.5"><path d="M104,46 H294 L312,58 L298,70 L288,70 A15,22 0 0,1 258,70 A15,22 0 0,1 228,70 A15,22 0 0,1 198,70 A15,22 0 0,1 168,70 A15,22 0 0,1 138,70 L138,70 L104,74 Z"/><rect x="98" y="40" width="22" height="40" rx="4"/><g transform="translate(112 60) scale(1.4706 1.4706) translate(-112 -60)" stroke-width="1.7"><circle cx="61" cy="60" r="51"/></g></g>
+    <g stroke-width="1.25" transform="rotate(-90 8.5 60)"><circle cx="8.5" cy="60" r="13"/></g>
+    <path d="M150,54 H286" stroke-width="1"/>
+    <text transform="translate(53.5 60) rotate(-90)" y="10.2" fill="#fff" stroke="none" text-anchor="middle" font-family="Tahoma, Verdana, sans-serif" font-size="28">U4J3</text>
+  </g>
+
+  <g id="klic-a-labels" fill="#fff" font-family="'Courier New', Courier, monospace">
+    <text x="1500" y="1355.4" font-size="28"><tspan x="1500" dy="0">• červená barva</tspan><tspan x="1500" dy="45">• kulatá hlava</tspan><tspan x="1500" dy="45">• kruhový otvor</tspan><tspan x="1500" dy="45">• obloučkové zuby</tspan><tspan x="1500" dy="45">• nápis U4J3</tspan></text>
+  </g>
+
+  <g id="klic-b-top-view" transform="translate(620 1861) rotate(90) scale(2)" fill="none" stroke="#fff" stroke-linejoin="round">
+    <mask id="klic-b-outside" maskUnits="userSpaceOnUse" x="-48" y="-25" width="370" height="170">
+      <rect x="-48" y="-25" width="370" height="170" fill="#fff"/>
+      <g fill="#000" stroke="none"><path d="M104,46 H294 L312,58 L298,70 L288,70 L288,92 L266.6,92 L266.6,74 L245.1,74 L245.1,92 L223.7,92 L223.7,74 L202.3,74 L202.3,92 L180.9,92 L180.9,74 L159.4,74 L159.4,92 L138,92 L138,70 L104,74 Z"/><rect x="98" y="40" width="22" height="40" rx="4"/><g transform="translate(112 60) scale(1.5 1.5) translate(-112 -60)"><polygon points="112,60 87,110 37,110 12,60 37,10 87,10"/></g></g>
+    </mask>
+    <g mask="url(#klic-b-outside)" stroke-width="2.5"><path d="M104,46 H294 L312,58 L298,70 L288,70 L288,92 L266.6,92 L266.6,74 L245.1,74 L245.1,92 L223.7,92 L223.7,74 L202.3,74 L202.3,92 L180.9,92 L180.9,74 L159.4,74 L159.4,92 L138,92 L138,70 L104,74 Z"/><rect x="98" y="40" width="22" height="40" rx="4"/><g transform="translate(112 60) scale(1.5 1.5) translate(-112 -60)" stroke-width="1.6669999999999998"><polygon points="112,60 87,110 37,110 12,60 37,10 87,10"/></g></g>
+    <g stroke-width="1.25" transform="rotate(-90 7 60)"><polygon points="7,46 20.9,70 -6.9,70"/></g>
+    <path d="M150,54 H286" stroke-width="1"/>
+    <text transform="translate(52 60) rotate(-90)" y="10.2" fill="#fff" stroke="none" text-anchor="middle" font-family="Tahoma, Verdana, sans-serif" font-size="28">8FUT</text>
+  </g>
+
+  <g id="klic-b-labels" fill="#fff" font-family="'Courier New', Courier, monospace">
+    <text x="650" y="2155.4" font-size="28"><tspan x="650" dy="0">• šedá barva</tspan><tspan x="650" dy="45">• šestiúhelníková hlava</tspan><tspan x="650" dy="45">• trojúhelníkový otvor</tspan><tspan x="650" dy="45">• hranaté zuby</tspan><tspan x="650" dy="45">• nápis 8FUT</tspan></text>
+  </g>
+
+  <g id="title-block" fill="none" stroke="#fff" stroke-width="5" transform="translate(1150 2635)">
+    <rect x="0" y="0" width="900" height="300"/>
+    <path d="M0 100 H900 M0 200 H900 M450 100 V300" stroke-width="3.5"/>
+    <g fill="#fff" stroke="none" font-family="'Courier New', Courier, monospace">
+      <text x="25" y="73" font-size="60" font-weight="bold" letter-spacing="6">PĚT KLÍČŮ</text>
+      <g font-size="40" font-weight="bold" letter-spacing="3">
+        <text x="25" y="165">MĚŘÍTKO:</text>
+        <text x="428" y="165" text-anchor="end">1:1</text>
+        <text x="25" y="265">FORMÁT:</text>
+        <text x="428" y="265" text-anchor="end">A4</text>
+        <text x="475" y="165">DATUM:</text>
+        <text x="878" y="165" text-anchor="end">2026-10</text>
+        <text x="475" y="265">KÓD:</text>
+        <text x="878" y="265" text-anchor="end">BP-002</text>
+      </g>
+    </g>
+  </g>
+</svg>
